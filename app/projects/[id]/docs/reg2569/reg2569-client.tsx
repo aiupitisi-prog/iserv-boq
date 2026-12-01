@@ -155,8 +155,11 @@ function RulesetProvenanceBlock({ ruleset }: { ruleset: Ruleset | null }) {
         {ruleset ? `${ruleset.name} (id ${ruleset.id})` : "ไม่ทราบชุดกฎ (unverified)"}
       </p>
       <p>
+        <b>เอกสารต้นทาง:</b> {ruleset?.sourceDoc || "ไม่ระบุ (unverified)"}
+      </p>
+      <p>
         <b>มีผลตั้งแต่:</b> {ruleset?.effectiveFrom || "ไม่ระบุ (unverified)"} ·{" "}
-        <b>checksum:</b> {shortChecksum(ruleset?.checksum)} ·{" "}
+        <b>checksum เต็ม:</b> {ruleset?.checksum || "—"} ·{" "}
         <b>ที่มา:</b> {rulesetProvenanceLabel(ruleset)}
       </p>
       {ruleset && ruleset.notices && ruleset.notices.length > 0 ? (
@@ -197,6 +200,8 @@ export default function Reg2569Client({ projectId }: { projectId: string }) {
   const [only, setOnly] = useState<number | null>(null);
   const [exporting, setExporting] = useState(false);
   const [exportErr, setExportErr] = useState<string | null>(null);
+  // วันที่พิมพ์กำหนดครั้งเดียวตอน mount — กัน hydration mismatch จาก new Date() ใน render (N-01)
+  const [printedOn] = useState(() => new Date());
 
   useEffect(() => {
     (async () => {
@@ -275,7 +280,7 @@ export default function Reg2569Client({ projectId }: { projectId: string }) {
   const p1Pages = rep.p1Sheets.length;
   // จำนวนแผ่นรวมของชุด (ใช้ในหัวแบบ ปร.4 แบบ "แบบ … ทั้งหมด จำนวน … แผ่น")
   const totalPages = 5 + p1Pages + (rep.p2 ? 2 : 0) + (rep.p3 ? 1 + rep.p3.reasons.length : 0);
-  const today = thDate(new Date());
+  const today = thDate(printedOn);
 
   // ชุดเผยแพร่ตามข้อ 20 — xlsx หลายชีต (เกิดเฉพาะชีตที่มีข้อมูลจริง)
   const exportPublish = async () => {
@@ -350,7 +355,7 @@ export default function Reg2569Client({ projectId }: { projectId: string }) {
       ))}
 
       {/* ————— หัว-ท้ายกระดาษซ้ำทุกหน้าตอนพิมพ์ ————— */}
-      <div className="print-header">{project.name} · รายงานราคากลาง 9 ชิ้น{regYear ? ` (ระเบียบ พ.ศ. ${regYear})` : ""}</div>
+      <div className="print-header">{project.name} · รายงานราคากลาง 9 ชิ้น{regYear ? ` (ระเบียบ พ.ศ. ${regYear})` : " (ไม่ทราบปี พ.ศ. — unverified)"}</div>
       <div className="print-footer">
         จัดทำด้วยระบบ iserv BOQ — ไม่ใช่ราคามาตรฐานของกรมบัญชีกลาง · พิมพ์ {today}
         <br />

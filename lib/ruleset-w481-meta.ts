@@ -20,9 +20,11 @@ export function withW481Provenance(rs: Ruleset): Ruleset {
     retrievedFrom: rs.sourceUrl,
   };
   const notices = rs.notices ?? [];
+  // เติมคำเตือน mirror เฉพาะ provenance ที่ยังไม่ยืนยัน — ห้ามติดป้ายขัดกับ official ที่ human ยืนยันแล้ว
+  const needsMirrorNotice = provenance.sourceKind === "mirror-unverified" && !notices.includes(W481_2569_MIRROR_NOTICE);
   return {
     ...rs,
     provenance,
-    notices: notices.includes(W481_2569_MIRROR_NOTICE) ? notices : [...notices, W481_2569_MIRROR_NOTICE],
+    notices: needsMirrorNotice ? [...notices, W481_2569_MIRROR_NOTICE] : notices,
   };
 }

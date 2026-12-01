@@ -50,6 +50,17 @@ describe("withW481Provenance — เติมที่มาของชุด�
     expect(withW481Provenance(other)).toBe(other);
   });
 
+  it("provenance official อยู่แล้ว — ไม่เติม mirror notice ที่ขัดกับสถานะ", () => {
+    const official: Ruleset = {
+      ...getW481Ruleset(),
+      provenance: { sourceKind: "official", verifiedAgainstGazette: true },
+    };
+    const out = withW481Provenance(official);
+    expect(out.provenance).toEqual(official.provenance);
+    expect(out.notices).toEqual(official.notices);
+    expect(out.notices).not.toContain(W481_2569_MIRROR_NOTICE);
+  });
+
   it("ผ่าน prepareImport (เส้นทางติดตั้งจริง) — provenance/notice ยังอยู่หลัง import", async () => {
     const { checksum: _setChecksum, ...base } = withW481Provenance(getW481Ruleset());
     const { rs } = await prepareImport(JSON.stringify(base));

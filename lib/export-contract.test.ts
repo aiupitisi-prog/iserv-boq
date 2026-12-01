@@ -173,7 +173,11 @@ describe("export-contract — แนบท้ายสัญญา (xlsx ชี�
     const winRow = rows.find((r) => r[0] === "ราคาตามคำเสนอของผู้ได้รับคัดเลือก (วงเงินตามสัญญา)");
     expect(Math.round(Number(winRow![1]) * 100)).toBe(RED.winningSat);
 
-    expect(allText(wb, "แนบท้ายสัญญา")).toContain(bahtText(RED.winningSat));
+    // N-04 — golden ตัวอักษรบาทเป็น literal (ไม่สร้าง expected ด้วย bahtText() เอง)
+    expect(RED.winningSat).toBe(3_288_472);
+    const winningText = "สามหมื่นสองพันแปดร้อยแปดสิบสี่บาทเจ็ดสิบสองสตางค์";
+    expect(bahtText(RED.winningSat)).toBe(winningText);
+    expect(allText(wb, "แนบท้ายสัญญา")).toContain(winningText);
   });
 
   it("ช่องเงิน/จำนวนเป็น number และราคาต่อหน่วยคำนวณจาก reducedSat เท่านั้น", async () => {
