@@ -7,8 +7,11 @@
 import type { FactorFRow, FactorFTable } from "../ruleset";
 
 export class CalcError extends Error {
-  code: "OUT_OF_TABLE" | "TABLE_INVALID" | "NO_TABLE";
-  constructor(code: "OUT_OF_TABLE" | "TABLE_INVALID" | "NO_TABLE", message: string) {
+  code: "OUT_OF_TABLE" | "TABLE_INVALID" | "NO_TABLE" | "OVERFLOW" | "INVALID_INPUT";
+  constructor(
+    code: "OUT_OF_TABLE" | "TABLE_INVALID" | "NO_TABLE" | "OVERFLOW" | "INVALID_INPUT",
+    message: string,
+  ) {
     super(message);
     this.code = code;
     this.name = "CalcError";

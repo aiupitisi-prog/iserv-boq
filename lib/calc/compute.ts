@@ -19,7 +19,7 @@ import type { BoqItem, BoqProject } from "../boq";
 import type { FactorFTable, Ruleset } from "../ruleset";
 import { selectFactorFTable } from "../ruleset";
 import { CalcError, lookupFactorF } from "./factorf";
-import { formatSatang, mulQty, pctOf, sumSatang, type Satang } from "./money";
+import { assertSafeSatang, formatSatang, mulQty, pctOf, sumSatang, type Satang } from "./money";
 
 export type CalcStepKind =
   | "material" // ก. ค่าวัสดุ
@@ -97,8 +97,8 @@ export function computeGovBOQ(project: BoqProject, ruleset: Ruleset | undefined 
         );
       }
     }
-    material += matSat;
-    labor += labSat;
+    material = assertSafeSatang(material + matSat, "ค่าวัสดุรวม (ก.)");
+    labor = assertSafeSatang(labor + labSat, "ค่าแรงรวม (ข.)");
   }
 
   if (needsSplit.length > 0) {
@@ -110,7 +110,7 @@ export function computeGovBOQ(project: BoqProject, ruleset: Ruleset | undefined 
     warnings.push(`ค่าวัสดุ+ค่าแรงไม่เท่ากับราคารวมของรายการ: ${mismatch.slice(0, 5).join("; ")}`);
   }
 
-  const directCost = material + labor;
+  const directCost = assertSafeSatang(material + labor, "ต้นทุนโดยตรงของโครงการ (A)");
   // กฎเหล็ก trace: แจ้งการปัดเศษระดับรายการ — ราคา/หน่วยปัดเป็นสตางค์ก่อนคูณปริมาณ (mulQty)
   const unitRoundNote = "ราคา/หน่วยของแต่ละรายการปัดเศษ half-up เป็นสตางค์ก่อนคูณด้วยปริมาณ (mulQty)";
   steps.push({ label: "ร่างประมาณราคาส่วน ก. — ค่าวัสดุอย่างน้อยที่สุด", satang: material, kind: "material", notes: [unitRoundNote] });
@@ -154,16 +154,20 @@ export function computeGovBOQ(project: BoqProject, ruleset: Ruleset | undefined 
     // OUT_OF_TABLE จาก lookupFactorF จะ propagate ขึ้นไปทันที = หยุดคำนวณ (ห้าม extrapolate;
     // ผู้เรียกระดับ UI/docs ใช้ computeGovBOQSafe ถ้าอยากแสดงแจ้งเตือนแทนการ throw)
     const r = lookupFactorF(directCost, table);
-    // เลือกคอลัมน์ที่ใช้จริงตามเงื่อนไขสัญญา — ขาดคอลัมน์ → เตือนแล้วใช้คอลัมน์ปกติ (รวม VAT)
+    // เลือกคอลัมน์ที่ใช้จริงตามเงื่อนไขสัญญา — ขาดคอลัมน์ → เตือนทั้งใน warnings และ step notes
+    // เพราะค่าที่ใช้วิ่งเข้ายอดรวมจริงและถูกพิมพ์ในกล่องคำเตือนของชุดเอกสาร (ไม่ใช่แค่ชิ้น 8)
     let applied = r.factor;
     let appliedLabel = "Factor F";
-    const colNotes: string[] = [];
+    let appliedCol: "D" | "F" | "D2" | "D3" = "D";
+    let missingNoVat = false;
+    let missingRain = false;
     if (cond?.noVat) {
       if (r.noVat !== undefined) {
         applied = r.noVat;
         appliedLabel = 'Factor F "รวมในรูป Factor" (ไม่รวม VAT — หมายเหตุ 2 ของประกาศ)';
+        appliedCol = "F";
       } else {
-        colNotes.push('เงื่อนไขระบุไม่ชำระ VAT (noVat) แต่ตารางที่เลือกไม่มีคอลัมน์ "รวมในรูป Factor" — ใช้คอลัมน์ Factor F ปกติ (รวม VAT) แทน');
+        missingNoVat = true;
       }
     }
     if (cond?.rain) {
@@ -171,18 +175,37 @@ export function computeGovBOQ(project: BoqProject, ruleset: Ruleset | undefined 
       if (rainVal !== undefined) {
         applied = rainVal;
         appliedLabel = `Factor F ฝนชุก ${cond.rain}`;
+        appliedCol = cond.rain === 1 ? "D2" : "D3";
       } else {
-        colNotes.push(`เงื่อนไขระบุพื้นที่ฝนชุก ${cond.rain} แต่ตารางที่เลือกไม่มีคอลัมน์ Factor F ฝนชุก — ใช้คอลัมน์ Factor F ปกติ (รวม VAT) แทน`);
+        missingRain = true;
       }
     }
-    if (cond?.noVat && cond?.rain) {
+    // ข้อความ fallback ต้องระบุคอลัมน์ที่ใช้จริง ไม่ใช่สมมติว่าเป็นคอลัมน์ปกติเสมอ
+    const usedColumnLabel =
+      appliedCol === "F"
+        ? 'คอลัมน์ "รวมในรูป Factor" (ไม่รวม VAT — หมายเหตุ 2 ของประกาศ)'
+        : appliedCol === "D2" || appliedCol === "D3"
+          ? `คอลัมน์ Factor F ฝนชุก ${cond?.rain} (รวม VAT)`
+          : "คอลัมน์ Factor F ปกติ (รวม VAT)";
+    const colNotes: string[] = [];
+    if (missingNoVat) {
+      const msg = `เงื่อนไขระบุไม่ชำระ VAT (noVat) แต่ตารางที่เลือกไม่มีคอลัมน์ "รวมในรูป Factor" — ใช้${usedColumnLabel}แทน — unverified: ตรวจกับเงื่อนไขสัญญา/เอกสารก่อนใช้จริง`;
+      colNotes.push(msg);
+      warnings.push(msg);
+    }
+    if (missingRain) {
+      const msg = `เงื่อนไขระบุพื้นที่ฝนชุก ${cond?.rain} แต่ตารางที่เลือกไม่มีคอลัมน์ Factor F ฝนชุก — ใช้${usedColumnLabel}แทน — unverified: ตรวจกับเงื่อนไขสัญญา/เอกสารก่อนใช้จริง`;
+      colNotes.push(msg);
+      warnings.push(msg);
+    }
+    if (cond?.noVat && cond?.rain && (appliedCol === "D2" || appliedCol === "D3")) {
       const bothMsg =
-        "เงื่อนไขระบุทั้งไม่ชำระ VAT และฝนชุก — ตารางของประกาศไม่มีคอลัมน์ “รวมในรูป Factor” แยกตามฝนชุก จึงใช้คอลัมน์ฝนชุก (รวม VAT) — unverified: ตรวจยืนยันกับเอกสารก่อนใช้จริง";
+        "เงื่อนไขระบุทั้งไม่ชำระ VAT และฝนชุก — ตารางที่เลือกไม่มีคอลัมน์ “รวมในรูป Factor” แยกตามฝนชุก จึงใช้คอลัมน์ฝนชุก (รวม VAT) — unverified: ตรวจยืนยันกับเอกสารก่อนใช้จริง";
       colNotes.push(bothMsg);
       warnings.push(bothMsg); // ยกขึ้นกล่องเตือน (นอกจาก step note) — ค่าที่ใช้วิ่งเข้ายอดรวมจริง ผู้ใช้ต้องเห็นเด่น ๆ
     }
     factorF = applied;
-    afterFactor = Math.round(directCost * applied); // ปัดเศษ half-up เป็นสตางค์
+    afterFactor = assertSafeSatang(Math.round(directCost * applied), "ยอดหลังปรับ Factor F"); // ปัดเศษ half-up เป็นสตางค์
     const openLabel = r.row.open
       ? " (ช่วงปลายเปิด — ค่าคงที่ตามประกาศ)"
       : r.interpolated
@@ -223,7 +246,7 @@ export function computeGovBOQ(project: BoqProject, ruleset: Ruleset | undefined 
 
   let swc: Satang | null = null;
   if (ruleset?.swcPct !== undefined) {
-    const base = afterFactor + (contingency ?? 0);
+    const base = assertSafeSatang(afterFactor + (contingency ?? 0), "ฐานค่าดำเนินงาน");
     swc = pctOf(base, ruleset.swcPct);
     steps.push({
       label: `ค่าดำเนินงาน ${ruleset.swcPct}% ของยอดรวมก่อนค่าดำเนินงาน`,

@@ -6,7 +6,7 @@
 | ฉบับ | v1.1 |
 | วันที่ | 19 พฤศจิกายน 2569 |
 | เจ้าของ | เจ้าของโปรเจกต์ iServ BOQ (human owner) |
-| สถานะ | v1.1 — สร้างไฟล์ agent/skill ครบแล้ว (19 พ.ย. 2569); pilot ยังไม่เริ่ม |
+| สถานะ | v1.1 — สร้างไฟล์ agent/skill ครบ (19 พ.ย. 2569); pilot W2 (R3) ผ่าน G2 + release 26 พ.ย./1 ธ.ค. 2569; pilot W1 (R2) audit + fixes ผ่าน G2 (1 ธ.ค. 2569); W3–W6 ยังไม่เริ่ม |
 | Baseline repo | `f2d5d07` · งานรอบ 10 (โค้ด) `afeb448` |
 | Production | https://iserv-boq.vercel.app |
 | เอกสารอ้างอิง | `docs/PRD.md` v1.3 · `docs/PROGRESS-REPORT-2569-11-13.md` §16 · `docs/reg-2569/README.md` |
@@ -909,7 +909,7 @@ Next owner:
 
 **Acceptance:** metrics ถึงเป้าหมาย หรือมีแผนแก้ที่ชัด
 
-### 12.1 สถานะการสร้างไฟล์ (20 พ.ย. 2569)
+### 12.1 สถานะการสร้างไฟล์ (อัปเดต 1 ธ.ค. 2569)
 
 | หมวด | สถานะ |
 |---|---|
@@ -917,7 +917,8 @@ Next owner:
 | Skills S1–S8 | มีไฟล์ครบที่ `.claude/skills/<id>/SKILL.md` และ runtime โหลดได้ |
 | Operating docs | `docs/agent-ops/README.md` + `open-questions.md` + `scripts/verify-agent-assets.mjs` |
 | CI | `.github/workflows/ci.yml` — vitest/tsc/build + `verify:agents` (เพิ่ม 20 พ.ย. 2569) |
-| ยังไม่ทำ | pilot W1–W6, required status check, `boq-ui-engineer`, human sign-off U1–U5 |
+| Pilot | W2 (R3) ผ่าน G2 + release `63f0988`/`d20746d`; W1 (R2) audit + fixes ผ่าน G2 (1 ธ.ค. 2569) — ดู `docs/agent-ops/` |
+| ยังไม่ทำ | W3–W6, required status check, `boq-ui-engineer`, human sign-off U1–U5 |
 
 > การมีไฟล์ไม่ได้แปลว่า gate ผ่าน — pilot แต่ละรอบต้องสร้าง evidence ตาม §8 และให้ reviewer ตรวจก่อนปิดงาน
 

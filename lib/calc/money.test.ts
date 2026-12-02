@@ -1,7 +1,17 @@
 // เวกเตอร์ทดสอบเงินสตางค์ + บาทถ้วน — ตัวเลขเป็นข้อมูลทดสอบ ไม่ใช่ตัวเลขกฎหมาย
 import { describe, expect, it } from "vitest";
 import { bahtText } from "../bahttext";
-import { formatSatang, mulQty, pctOf, sumSatang, toSatang } from "./money";
+import { CalcError } from "./factorf";
+import { formatSatang, mulQty, pctOf, proportionSat, sumSatang, toSatang } from "./money";
+
+function calcErrorCode(fn: () => unknown): string | null {
+  try {
+    fn();
+    return null;
+  } catch (e) {
+    return e instanceof CalcError ? e.code : "NOT_CALC_ERROR";
+  }
+}
 
 describe("money (สตางค์ integer)", () => {
   it("toSatang — ปัด half-up ที่จุดเดียวของระบบ", () => {
@@ -32,6 +42,30 @@ describe("money (สตางค์ integer)", () => {
   it("sumSatang + formatSatang", () => {
     expect(sumSatang([100, 250, 3])).toBe(353);
     expect(formatSatang(1234500)).toBe("12,345.00");
+  });
+
+  it("proportionSat — แจกสัดส่วน half-up (BigInt)", () => {
+    expect(proportionSat(1000, 1, 3)).toBe(333); // 333.33 → 333
+    expect(proportionSat(1, 1, 2)).toBe(1); // 0.5 → 1 (half-up)
+    expect(proportionSat(1, 1, 3)).toBe(0); // 0.333 → 0
+    expect(proportionSat(0, 1, 2)).toBe(0);
+    expect(proportionSat(1, 1, 0)).toBe(0);
+    expect(proportionSat(999, 999, 1000)).toBe(998); // 998.001 → 998
+  });
+
+  it("ปฏิเสธยอดเกิน Number.MAX_SAFE_INTEGER — throw ไม่คืนยอดเพี้ยน", () => {
+    // toSatang: 1e15 บาท = 1e17 สตางค์ เกินขอบเขต
+    expect(calcErrorCode(() => toSatang(1e15))).toBe("OVERFLOW");
+    // mulQty: ราคา/หน่วย 1e9 บาท (1e11 สตางค์) × ปริมาณ 1e18
+    expect(calcErrorCode(() => mulQty(1e18, 1e9))).toBe("OVERFLOW");
+    // pctOf: ฐาน 1e16 ไม่ใช่สตางค์จำนวนเต็มที่ปลอดภัย
+    expect(calcErrorCode(() => pctOf(1e16, 5))).toBe("INVALID_INPUT");
+    // pctOf: ผลลัพธ์ 1.8e16 สตางค์ เกินขอบเขต
+    expect(calcErrorCode(() => pctOf(9e15, 200))).toBe("OVERFLOW");
+    // sumSatang: บวกแล้วเกินขอบเขต
+    expect(calcErrorCode(() => sumSatang([Number.MAX_SAFE_INTEGER, 1]))).toBe("OVERFLOW");
+    // proportionSat: ผลคูณ BigInt แปลงกลับเป็น Number แล้วเกินขอบเขต
+    expect(calcErrorCode(() => proportionSat(Number.MAX_SAFE_INTEGER, Number.MAX_SAFE_INTEGER, 1))).toBe("OVERFLOW");
   });
 });
 

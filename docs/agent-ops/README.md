@@ -3,8 +3,8 @@
 โฟลเดอร์นี้เก็บหลักฐานการทำงานของทีมเอเจนต์ตาม `docs/PRD-AGENT-TEAM.md`
 ใช้ร่วมกับ skill `boq-agent-operating-model`
 
-> **สถานะ ณ 23 พ.ย. 2569:** สร้างไฟล์ agent/skill ครบ + CI baseline (U6) + agent asset check แล้ว แต่ยังไม่เริ่ม pilot W1–W6
-> โฟลเดอร์ย่อยเริ่มมีงานจริงแล้ว (`briefs/`, `releases/`) — ห้ามใส่ข้อมูลโครงการจริง/PII/token
+> **สถานะ ณ 1 ธ.ค. 2569:** สร้างไฟล์ agent/skill ครบ + CI baseline (U6) + agent asset check; pilot W2 (R3) ผ่าน G2 และ release แล้ว; pilot W1 (R2) audit + fixes ผ่าน G2; W3–W6 ยังไม่เริ่ม
+> โฟลเดอร์ย่อยมีงานจริงแล้ว (`briefs/`, `plans/`, `reviews/`, `releases/`) — ห้ามใส่ข้อมูลโครงการจริง/PII/token
 
 ## โครงสร้าง
 

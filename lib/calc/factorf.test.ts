@@ -58,7 +58,7 @@ describe("lookupFactorF (เวกเตอร์มาตรฐาน)", () => 
 
   it("เลือกช่วงถูกตารางเมื่อมีหลายช่วง", () => {
     const r1 = lookupFactorFByMillion(7, TEST_TABLE_2);
-    expect(r1.factor).toBeCloseTo(1.3 - ((1.3 - 1.25) * (7 - 5)) / 5, 10);
+    expect(r1.factor).toBeCloseTo(1.28, 10); // 1.3 − 0.05×((7−5)/5) = 1.28 (literal)
     const r2 = lookupFactorFByMillion(10, TEST_TABLE_2); // ขอบร่วม — ต้องเจอแถวใดแถวหนึ่งแบบค่าตรง
     expect(r2.interpolated).toBe(false);
     // ขอบร่วมต้องจับแถวล่างเสมอ (B ≤ x ≤ C ของแถวล่าง = สิ้นสุดที่ 10) → F = 1.25 เป็นค่าตรง

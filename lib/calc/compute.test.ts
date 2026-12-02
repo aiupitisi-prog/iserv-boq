@@ -5,6 +5,15 @@ import type { Ruleset } from "../ruleset";
 import { CalcError } from "./factorf";
 import { computeGovBOQ } from "./compute";
 
+function calcErrorCode(fn: () => unknown): string | null {
+  try {
+    fn();
+    return null;
+  } catch (e) {
+    return e instanceof CalcError ? e.code : "NOT_CALC_ERROR";
+  }
+}
+
 // ข้อมูลทดสอบสมมุติ — ห้ามใช้อ้างอิงจริง
 const TEST_RULESET: Ruleset = {
   id: "test-ruleset",
@@ -99,7 +108,7 @@ describe("computeGovBOQ", () => {
     );
     expect(r.directCost).toBe(1_500_000_000);
     expect(r.factorF).toBeCloseTo(1.225, 10);
-    expect(r.afterFactor).toBe(Math.round(1_500_000_000 * 1.225));
+    expect(r.afterFactor).toBe(1_837_500_000); // 1.5e9 × 1.225 = 1,837,500,000 สตางค์ (literal)
   });
 
   it("A นอกตาราง → throw OUT_OF_TABLE (ห้าม extrapolate)", () => {
@@ -166,5 +175,81 @@ describe("computeGovBOQ", () => {
         expect(s.notes?.some((n) => n.includes("อัตราจาก"))).toBe(true);
       }
     }
+  });
+
+  it("fallback noVat/rain ต้องขึ้น warnings ไม่ใช่แค่ step notes", () => {
+    const p = project([item({ qty: 1, price: 1000, matPrice: 1000, laborPrice: 0 })]);
+    p.factorFCond = { workType: "building", advancePct: 0, retentionPct: 0, noVat: true, rain: 1 };
+    const r = computeGovBOQ(p, TEST_RULESET);
+    expect(r.warnings.some((w) => w.includes("ไม่ชำระ VAT") && w.includes("ไม่มีคอลัมน์"))).toBe(true);
+    expect(r.warnings.some((w) => w.includes("ฝนชุก") && w.includes("ไม่มีคอลัมน์"))).toBe(true);
+    expect(r.warnings.some((w) => w.includes("ใช้คอลัมน์ Factor F ปกติ (รวม VAT)แทน"))).toBe(true);
+    // ไม่มีคอลัมน์ฝนชุกจริง → ต้องไม่กล่าวอ้างว่าใช้คอลัมน์ฝนชุก
+    expect(r.warnings.some((w) => w.includes("แยกตามฝนชุก"))).toBe(false);
+    const notes = r.steps.find((s) => s.kind === "factor")!.notes ?? [];
+    expect(notes.some((n) => n.includes("ไม่ชำระ VAT"))).toBe(true);
+    expect(notes.some((n) => n.includes("ฝนชุก"))).toBe(true);
+  });
+
+  it("noVat ไม่มีคอลัมน์แต่ฝนชุกมี → ใช้ฝนชุก + เตือนคอลัมน์ที่ใช้จริง", () => {
+    const rs: Ruleset = {
+      ...TEST_RULESET,
+      factorF: {
+        ...TEST_RULESET.factorF!,
+        rows: [{ B: 0, C: 100, D: 1.25, E: 1.2, D2: 1.35, E2: 1.3 }], // ข้อมูลสมมุติ
+      },
+    };
+    const p = project([item({ qty: 1, price: 1000, matPrice: 1000, laborPrice: 0 })]);
+    p.factorFCond = { workType: "building", advancePct: 0, retentionPct: 0, noVat: true, rain: 1 };
+    const r = computeGovBOQ(p, rs);
+    expect(r.warnings.some((w) => w.includes("ไม่ชำระ VAT") && w.includes("คอลัมน์ Factor F ฝนชุก 1"))).toBe(true);
+    expect(r.warnings.some((w) => w.includes("เงื่อนไขระบุทั้งไม่ชำระ VAT และฝนชุก"))).toBe(true);
+    const factorStep = r.steps.find((s) => s.kind === "factor")!;
+    expect(factorStep.label).toContain("ฝนชุก 1");
+    expect(factorStep.notes?.some((n) => n.includes("เงื่อนไขระบุทั้งไม่ชำระ VAT และฝนชุก"))).toBe(true);
+  });
+
+  it("noVat + ฝนชุกมีทั้งสองคอลัมน์ → ใช้ฝนชุก + เตือนทั้งคู่", () => {
+    const rs: Ruleset = {
+      ...TEST_RULESET,
+      factorF: {
+        ...TEST_RULESET.factorF!,
+        rows: [{ B: 0, C: 100, D: 1.25, E: 1.2, F: 1.1, G: 1.05, D2: 1.35, E2: 1.3 }], // ข้อมูลสมมุติ
+      },
+    };
+    const p = project([item({ qty: 1, price: 1000, matPrice: 1000, laborPrice: 0 })]);
+    p.factorFCond = { workType: "building", advancePct: 0, retentionPct: 0, noVat: true, rain: 1 };
+    const r = computeGovBOQ(p, rs);
+    expect(r.warnings.some((w) => w.includes("เงื่อนไขระบุทั้งไม่ชำระ VAT และฝนชุก"))).toBe(true);
+    // ทั้งสองคอลัมน์มี → ไม่ใช่กรณี fallback ของ noVat
+    expect(r.warnings.some((w) => w.includes("แต่ตารางที่เลือกไม่มีคอลัมน์"))).toBe(false);
+    expect(r.steps.find((s) => s.kind === "factor")!.label).toContain("ฝนชุก 1");
+  });
+
+  it("ต้นทุนโดยตรงเกิน safe integer → throw (ไม่คืนยอดเพี้ยน)", () => {
+    expect(calcErrorCode(() => computeGovBOQ(project([item({ qty: 1e18, price: 1e9 })]), TEST_RULESET))).toBe("OVERFLOW");
+  });
+
+  it("ผลรวมหลายรายการเกิน safe integer → throw", () => {
+    const big = item({ qty: 5e13, price: 1, matPrice: 1, laborPrice: 0 }); // 5e15 สตางค์/รายการ (safe)
+    expect(
+      calcErrorCode(() => computeGovBOQ(project([big, { ...big, id: "it_2" }]), TEST_RULESET)),
+    ).toBe("OVERFLOW");
+  });
+
+  it("ยอดหลัง Factor F เกิน safe integer → throw", () => {
+    const wide: Ruleset = {
+      ...TEST_RULESET,
+      factorF: {
+        ...TEST_RULESET.factorF!,
+        rows: [{ B: 0, C: 1_000_000_000, D: 1.25, E: 1.2 }], // ข้อมูลสมมุติ — ช่วงกว้างพอให้ A อยู่ในตาราง
+      },
+    };
+    // A = 9e15 สตางค์ (safe) × F ≈ 1.2455 → 1.12e16 สตางค์ (unsafe)
+    expect(
+      calcErrorCode(() =>
+        computeGovBOQ(project([item({ qty: 9e13, price: 1, matPrice: 1, laborPrice: 0 })]), wide),
+      ),
+    ).toBe("OVERFLOW");
   });
 });
