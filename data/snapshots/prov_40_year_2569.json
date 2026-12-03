@@ -1,7 +1,7 @@
 {
   "prov": "40",
   "year": 2569,
-  "fetchedAt": "2026-12-02T22:45:24.224Z",
+  "fetchedAt": "2026-12-03T22:38:20.319Z",
   "rows": [
     {
       "code": "0101010100100000",
@@ -257,14 +257,168 @@
       "year": 2569
     },
     {
+      "code": "0101020100200000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 210 กก./ตร.ซม. (ทรงกระบอก 180 กก./ตร.ซม.) ตรา ซีแพค (CPAC)",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2617.81,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020100300000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 240 กก./ตร.ซม. (ทรงกระบอก 210 กก./ตร.ซม.) ตรา ซีแพค (CPAC)",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2672.57,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020100400000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 280 กก./ตร.ซม. (ทรงกระบอก 240 กก./ตร.ซม.) ตรา ซีแพค (CPAC)",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2724.54,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020100600000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 320 กก./ตร.ซม. (ทรงกระบอก 280 กก./ตร.ซม.) ตรา ซีแพค (CPAC)",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2845.94,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020100700000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 350 กก./ตร.ซม. (ทรงกระบอก 300 กก./ตร.ซม.) ตรา ซีแพค (CPAC)",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2983.6,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020100800000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 380 กก./ตร.ซม. (ทรงกระบอก 320 กก./ตร.ซม.) ตรา ซีแพค (CPAC)",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 3051.17,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020100900000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 400 กก./ตร.ซม. (ทรงกระบอก 350 กก./ตร.ซม.) ตรา ซีแพค (CPAC)",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 3133.41,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020102800000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 210 กก./ตร.ซม. (ทรงกระบอก 180 กก./ตร.ซม.) ตรา อินทรีคอนกรีต",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2697.15,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020102900000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 240 กก./ตร.ซม. (ทรงกระบอก 210 กก./ตร.ซม.) ตรา อินทรีคอนกรีต",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2770.52,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020103000000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 280 กก./ตร.ซม. (ทรงกระบอก 240 กก./ตร.ซม.) ตรา อินทรีคอนกรีต",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2818.88,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020103200000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 320 กก./ตร.ซม. (ทรงกระบอก 280 กก./ตร.ซม.) ตรา อินทรีคอนกรีต",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2940.61,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020103300000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 350 กก./ตร.ซม. (ทรงกระบอก 300 กก./ตร.ซม.) ตรา อินทรีคอนกรีต",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 2988.97,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020103400000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 380 กก./ตร.ซม. (ทรงกระบอก 320 กก./ตร.ซม.) ตรา อินทรีคอนกรีต",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 3037.34,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
+      "code": "0101020103500000",
+      "name": "คอนกรีตผสมเสร็จ มอก. 213-2560 กำลังอัดประลัยรูปลูกบาศก์ 400 กก./ตร.ซม. (ทรงกระบอก 350 กก./ตร.ซม.) ตรา อินทรีคอนกรีต",
+      "unit": "ลบ.ม.",
+      "headCategory": "01",
+      "headCategoryName": "วัสดุเทหล่อกับที่",
+      "price": 3135.7,
+      "priceVAT": null,
+      "month": 11,
+      "year": 2569
+    },
+    {
       "code": "0201010100100000",
       "name": "คอนกรีตบล็อกก่อผนัง  ชนิดธรรมดา  ขนาด   19 x 39 x 7 ซม.",
       "unit": "ก้อน",
       "headCategory": "02",
       "headCategoryName": "วัสดุก่อ",
-      "price": 7.95,
+      "price": 7.48,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -275,7 +429,7 @@
       "headCategoryName": "วัสดุก่อ",
       "price": 23.13,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -286,7 +440,7 @@
       "headCategoryName": "วัสดุก่อ",
       "price": 37.38,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -297,7 +451,7 @@
       "headCategoryName": "วัสดุก่อ",
       "price": 51.4,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -308,7 +462,7 @@
       "headCategoryName": "ชิ้นส่วนโครงสร้างสำเร็จรูป",
       "price": 1714.96,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -319,7 +473,7 @@
       "headCategoryName": "ชิ้นส่วนโครงสร้างสำเร็จรูป",
       "price": 2275.7,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -330,7 +484,7 @@
       "headCategoryName": "ชิ้นส่วนโครงสร้างสำเร็จรูป",
       "price": 3154.21,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -341,7 +495,7 @@
       "headCategoryName": "ชิ้นส่วนโครงสร้างสำเร็จรูป",
       "price": 313.08,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -352,7 +506,7 @@
       "headCategoryName": "ชิ้นส่วนโครงสร้างสำเร็จรูป",
       "price": 406.54,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -427,9 +581,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 19786.14,
+      "price": 20207.12,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -438,9 +592,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 18541.76,
+      "price": 19478.21,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -449,9 +603,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 22101.54,
+      "price": 22417.28,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -460,9 +614,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 21663.11,
+      "price": 21966.33,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -471,9 +625,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 22167.92,
+      "price": 22377.85,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -482,9 +636,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 22739.9,
+      "price": 22812.67,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -548,9 +702,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 20330.14,
+      "price": 20481.86,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -559,9 +713,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 18891.56,
+      "price": 19049.43,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -570,9 +724,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 19337.15,
+      "price": 19396.38,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -581,9 +735,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 19404.09,
+      "price": 19479.89,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -592,9 +746,9 @@
       "unit": "ตัน",
       "headCategory": "04",
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
-      "price": 18713.42,
+      "price": 18749.81,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -605,7 +759,7 @@
       "headCategoryName": "วัสดุชิ้นส่วนหน้าตัดรูปต่างๆ",
       "price": 49.07,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -616,7 +770,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 90.65,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -627,7 +781,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 115.43,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -638,7 +792,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 133.18,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -649,7 +803,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 331.78,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -660,7 +814,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 421.97,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -671,7 +825,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 656.55,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -682,7 +836,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 278.98,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -693,7 +847,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 350,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -704,7 +858,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 461.22,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -715,7 +869,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 10.28,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -726,7 +880,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 14.95,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -735,9 +889,9 @@
       "unit": "อัน",
       "headCategory": "05",
       "headCategoryName": "วัสดุท่อ",
-      "price": 24.3,
+      "price": 28.51,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -748,7 +902,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 14.49,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -759,7 +913,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 24.3,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -770,7 +924,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 30.84,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -781,7 +935,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 19.63,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -792,7 +946,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 25.54,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -803,7 +957,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 38.94,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -814,7 +968,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 54.67,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -825,7 +979,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 67.76,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -836,7 +990,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 102.34,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -847,7 +1001,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 176.64,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -858,7 +1012,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 264.96,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -869,7 +1023,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 438.79,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -880,7 +1034,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 682.25,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -891,7 +1045,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 970.1,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -902,7 +1056,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 4.44,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -913,7 +1067,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 5.02,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -924,7 +1078,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 8.18,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -935,7 +1089,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 14.49,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -946,7 +1100,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 22.9,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -957,7 +1111,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 38.79,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -968,7 +1122,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 63.55,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -979,7 +1133,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 113.09,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -990,7 +1144,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 4.91,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1001,7 +1155,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 6.66,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1012,7 +1166,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 11.68,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1023,7 +1177,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 22.9,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1034,7 +1188,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 36.45,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1045,7 +1199,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 82.71,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1056,7 +1210,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 117.76,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1067,7 +1221,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 200,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1078,7 +1232,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 6.78,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1089,7 +1243,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 8.88,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1100,7 +1254,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 16.83,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1111,7 +1265,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 25.7,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1122,7 +1276,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 34.58,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1133,7 +1287,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 50,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1144,7 +1298,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 118.23,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1155,7 +1309,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 221.03,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1166,7 +1320,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 419.63,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1177,7 +1331,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 313.09,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1188,7 +1342,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 413.55,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1199,7 +1353,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 724.3,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1210,7 +1364,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 400.94,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1221,7 +1375,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 525.7,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1232,7 +1386,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 728.98,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1243,7 +1397,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 878.51,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1254,7 +1408,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 1677.57,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1265,7 +1419,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 2429.91,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1276,7 +1430,7 @@
       "headCategoryName": "วัสดุท่อ",
       "price": 2948.6,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1287,7 +1441,7 @@
       "headCategoryName": "วัสดุลวดตาข่าย มุ้งลวด ลวดหนาม",
       "price": 53.29,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1298,7 +1452,7 @@
       "headCategoryName": "วัสดุฉนวน",
       "price": 368.23,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1309,7 +1463,7 @@
       "headCategoryName": "วัสดุฉนวน",
       "price": 499.07,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1320,7 +1474,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 13.79,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1331,7 +1485,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 13.32,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1342,7 +1496,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 69.16,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1364,7 +1518,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 56.07,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1375,7 +1529,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 69.16,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1386,7 +1540,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 57.48,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1397,7 +1551,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 63.09,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1408,7 +1562,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 64.49,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1419,7 +1573,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 48.13,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1430,7 +1584,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 53.74,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1441,7 +1595,7 @@
       "headCategoryName": "วัสดุแผ่นซ้อนทับ",
       "price": 56.08,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1452,7 +1606,7 @@
       "headCategoryName": "วัสดุแผ่นแข็ง",
       "price": 133.18,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1463,7 +1617,7 @@
       "headCategoryName": "วัสดุแผ่นแข็ง",
       "price": 207.95,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1474,7 +1628,7 @@
       "headCategoryName": "วัสดุแผ่นแข็ง",
       "price": 205.61,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1483,9 +1637,9 @@
       "unit": "แผ่น",
       "headCategory": "09",
       "headCategoryName": "วัสดุแผ่นแข็ง",
-      "price": 1766.36,
+      "price": 1761.69,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1494,9 +1648,9 @@
       "unit": "แผ่น",
       "headCategory": "09",
       "headCategoryName": "วัสดุแผ่นแข็ง",
-      "price": 3369.16,
+      "price": 3332.71,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1507,7 +1661,7 @@
       "headCategoryName": "วัสดุแผ่นแข็ง",
       "price": 18.69,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1518,7 +1672,7 @@
       "headCategoryName": "วัสดุแผ่นแข็ง",
       "price": 20.56,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1529,7 +1683,7 @@
       "headCategoryName": "วัสดุแผ่นแข็ง",
       "price": 23.36,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1540,7 +1694,7 @@
       "headCategoryName": "วัสดุแผ่นแข็ง",
       "price": 25.23,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1670,9 +1824,9 @@
       "unit": "แกลลอน",
       "headCategory": "12",
       "headCategoryName": "วัสดุฉาบผิว",
-      "price": 828.04,
+      "price": 956.08,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1683,7 +1837,7 @@
       "headCategoryName": "วัสดุฉาบผิว",
       "price": 726.17,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1694,7 +1848,7 @@
       "headCategoryName": "วัสดุฉาบผิว",
       "price": 680.38,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1705,7 +1859,7 @@
       "headCategoryName": "วัสดุฉาบผิว",
       "price": 429.91,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1716,7 +1870,7 @@
       "headCategoryName": "วัสดุฉาบผิว",
       "price": 542.99,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1727,7 +1881,7 @@
       "headCategoryName": "วัสดุฉาบผิว",
       "price": 610.28,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1736,9 +1890,9 @@
       "unit": "แกลลอน",
       "headCategory": "12",
       "headCategoryName": "วัสดุฉาบผิว",
-      "price": 838.79,
+      "price": 889.26,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1747,9 +1901,9 @@
       "unit": "แกลลอน",
       "headCategory": "12",
       "headCategoryName": "วัสดุฉาบผิว",
-      "price": 1153.27,
+      "price": 1139.72,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1760,7 +1914,7 @@
       "headCategoryName": "วัสดุฉาบผิว",
       "price": 677.57,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1782,7 +1936,7 @@
       "headCategoryName": "วัสดุขัดผิว",
       "price": 93.46,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1793,7 +1947,7 @@
       "headCategoryName": "วัสดุขัดผิว",
       "price": 98.13,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1804,7 +1958,7 @@
       "headCategoryName": "วัสดุชิ้นส่วนสำเร็จรูป",
       "price": 1219.63,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1815,7 +1969,7 @@
       "headCategoryName": "วัสดุชิ้นส่วนสำเร็จรูป",
       "price": 684.58,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1947,7 +2101,7 @@
       "headCategoryName": "วัสดุผลิตภัณฑ์",
       "price": 3084.11,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1956,9 +2110,9 @@
       "unit": "ตัน",
       "headCategory": "15",
       "headCategoryName": "วัสดุผลิตภัณฑ์",
-      "price": 2584.11,
+      "price": 2612.15,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1969,7 +2123,7 @@
       "headCategoryName": "วัสดุผลิตภัณฑ์",
       "price": 3102.81,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -1991,7 +2145,7 @@
       "headCategoryName": "วัสดุผลิตภัณฑ์",
       "price": 3492.99,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2002,7 +2156,7 @@
       "headCategoryName": "วัสดุผลิตภัณฑ์",
       "price": 1383.18,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2013,7 +2167,7 @@
       "headCategoryName": "วัสดุผลิตภัณฑ์",
       "price": 495.33,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2024,7 +2178,7 @@
       "headCategoryName": "วัสดุผลิตภัณฑ์",
       "price": 141.59,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2035,7 +2189,7 @@
       "headCategoryName": "วัสดุผลิตภัณฑ์",
       "price": 113.55,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2044,9 +2198,9 @@
       "unit": "ถุง",
       "headCategory": "15",
       "headCategoryName": "วัสดุผลิตภัณฑ์",
-      "price": 770.56,
+      "price": 794.39,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2055,9 +2209,9 @@
       "unit": "ถุง",
       "headCategory": "15",
       "headCategoryName": "วัสดุผลิตภัณฑ์",
-      "price": 457.48,
+      "price": 467.29,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2068,7 +2222,7 @@
       "headCategoryName": "วัสดุผลิตภัณฑ์",
       "price": 195.33,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2079,7 +2233,7 @@
       "headCategoryName": "วัสดุผลิตภัณฑ์",
       "price": 271.03,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2088,9 +2242,9 @@
       "unit": "ตัน",
       "headCategory": "15",
       "headCategoryName": "วัสดุผลิตภัณฑ์",
-      "price": 1581.78,
+      "price": 1628.51,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2156,7 +2310,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานประปา",
       "price": 107.48,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2167,7 +2321,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานประปา",
       "price": 144.86,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2178,7 +2332,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานสุขาภิบาล",
       "price": 6096.73,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2189,7 +2343,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานสุขาภิบาล",
       "price": 7077.11,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2200,7 +2354,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานสุขาภิบาล",
       "price": 10168.7,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2211,7 +2365,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานไฟฟ้า",
       "price": 1907.95,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2222,7 +2376,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานไฟฟ้า",
       "price": 2861.22,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2233,7 +2387,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานไฟฟ้า",
       "price": 850.47,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2244,7 +2398,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานไฟฟ้า",
       "price": 1294.86,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2255,7 +2409,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานไฟฟ้า",
       "price": 31.78,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2266,7 +2420,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานไฟฟ้า",
       "price": 97.2,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2277,7 +2431,7 @@
       "headCategoryName": "วัสดุและอุปกรณ์งานไฟฟ้า",
       "price": 116.83,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2286,9 +2440,9 @@
       "unit": "หลอด",
       "headCategory": "20",
       "headCategoryName": "วัสดุและอุปกรณ์งานไฟฟ้า",
-      "price": 104.21,
+      "price": 105.61,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
@@ -2297,9 +2451,9 @@
       "unit": "หลอด",
       "headCategory": "20",
       "headCategoryName": "วัสดุและอุปกรณ์งานไฟฟ้า",
-      "price": 114.95,
+      "price": 113.09,
       "priceVAT": null,
-      "month": 10,
+      "month": 11,
       "year": 2569
     },
     {
